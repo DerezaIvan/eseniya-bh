@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Есении - 2 года! | Приглашение на день рождения</title>
+  <meta name="description" content="Приглашаем на празднование дня рождения Есении - нам исполняется 2 года! 26 июля 2026 года. Ждём вас!">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Есении - 2 года!">
+  <meta property="og:description" content="Приглашаем на праздник! Отмечаем 26 июля 2026 года. Будем рады видеть вас!">
+  <meta property="og:image" content="assets/img/3.jpg">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Есении - 2 года!">
+  <meta name="twitter:description" content="Приглашаем на праздник! Отмечаем 26 июля 2026 года.">
+  <meta name="twitter:image" content="assets/img/3.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/img/3.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="header__logo">Есения</a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#about">Именинница</a>
+        <a class="nav__link" href="#gallery">Галерея</a>
+        <a class="nav__link" href="#details">Детали</a>
+        <a class="nav__link nav__link--cta" href="#rsvp">Форма для связи</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="hero__eyebrow">Приглашение на день рождения</p>
+          <h1 class="hero__title">Есении<br>исполнилось <span class="hero__age">2&nbsp;года</span>!</h1>
+          <p class="hero__date">26 июля 2026 · воскресенье - мы будем его праздновать!</p>
+
+          <div class="countdown" id="countdown" aria-label="Обратный отсчёт до праздника">
+            <p class="countdown__label">До праздника осталось</p>
+            <div class="countdown__grid">
+              <div class="countdown__cell"><span class="countdown__num" id="cd-days">—</span><span class="countdown__unit">дней</span></div>
+              <div class="countdown__cell"><span class="countdown__num" id="cd-hours">—</span><span class="countdown__unit">часов</span></div>
+              <div class="countdown__cell"><span class="countdown__num" id="cd-mins">—</span><span class="countdown__unit">минут</span></div>
+              <div class="countdown__cell"><span class="countdown__num" id="cd-secs">—</span><span class="countdown__unit">секунд</span></div>
+            </div>
+          </div>
+
+          <a href="#rsvp" class="btn btn--primary hero__cta">Подтвердить участие</a>
+        </div>
+
+        <div class="hero__media reveal">
+          <img src="assets/img/3.jpg" alt="Есения в праздничном платье держит воздушные шары" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">Наша именинница</h2>
+        <div class="about__inner">
+          <div class="about__media reveal">
+            <img src="assets/img/8.jpg" alt="Есения в панамке и платье с сердечками" loading="lazy">
+          </div>
+          <div class="about__text reveal">
+            <p>Наша малышка Есения стала на год старше - ей исполнилось <strong>два годика</strong>!</p>
+            <p>За эти два года она научилась бегать быстрее мамы, смеяться так, что смеётся весь дом, и дарить радость каждому, кто рядом.</p>
+            <p>Мы будем счастливы разделить этот особенный день с самыми близкими людьми - с вами!</p>
+            <ul class="about__facts">
+              <li><span class="about__fact-num">2</span>года исполняется</li>
+              <li><span class="about__fact-num">22.07</span>день рождения</li>
+              <li><span class="about__fact-num">26.07</span>празднуем!</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section section--alt" id="gallery">
+      <div class="container">
+        <h2 class="section__title reveal">Наша галерея</h2>
+        <p class="section__subtitle reveal">Маленькие мгновения большого счастья</p>
+
+        <div class="carousel reveal" id="carousel">
+          <button class="carousel__btn carousel__btn--prev" id="carousel-prev" aria-label="Предыдущее фото">‹</button>
+          <div class="carousel__viewport">
+            <div class="carousel__track" id="carousel-track">
+            </div>
+          </div>
+          <button class="carousel__btn carousel__btn--next" id="carousel-next" aria-label="Следующее фото">›</button>
+          <div class="carousel__dots" id="carousel-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="details section" id="details">
+      <div class="container">
+        <h2 class="section__title reveal">Детали праздника</h2>
+        <div class="details__grid">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">🎂</div>
+            <h3 class="card__title">Когда</h3>
+            <p class="card__text">26 июля 2026, воскресенье<br>сбор гостей в <strong>17:00</strong></p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">📍</div>
+            <h3 class="card__title">Где</h3>
+            <p class="card__text">Лен. Обл., д. Новосергиевка<br>ул. Единства д. 75</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">🎈</div>
+            <h3 class="card__title">Что вас ждёт</h3>
+            <p class="card__text">Торт, игры, вкусная еда<br>и много улыбок и радости!</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">👗</div>
+            <h3 class="card__title">Дресс-код</h3>
+            <p class="card__text">Его у нас нет<br> главное что бы вам было удобно!</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rsvp section section--alt" id="rsvp">
+      <div class="container rsvp__inner reveal">
+        <h2 class="section__title">Подтвердите участие</h2>
+        <p class="rsvp__text">Пожалуйста, дайте знать, сможете ли вы прийти,<br>до <strong>25 июля 2026</strong> - это поможет нам всё организовать.</p>
+        <div class="rsvp__buttons">
+          <a class="btn btn--primary" href="tel:+79992313060">📞 Позвонить</a>
+          <a class="btn btn--outline" href="https://t.me/alishka_komi" target="_blank" rel="noopener">✈️ Telegram</a>
+        </div>
+        <p class="rsvp__contact">Алина (мама Есении) <a href="tel:+79992313060">+7 (999) 231-30-60</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">С любовью, семья Есении</p>
+      <p class="footer__note">26.07.2026 · ждём вас на празднике!</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

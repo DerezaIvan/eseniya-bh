@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Фон -->
+  <rect width="64" height="64" rx="14" fill="#fdfaf6"/>
+  <!-- Верёвочка -->
+  <path d="M32 46c-3 4 3 6 0 10-2 3 1 5 1 6" fill="none" stroke="#a98790" stroke-width="2" stroke-linecap="round"/>
+  <!-- Узелок -->
+  <path d="M32 42l-4 5h8z" fill="#b06a82"/>
+  <!-- Шарик -->
+  <ellipse cx="32" cy="26" rx="16" ry="18" fill="#c2788f"/>
+  <!-- Блик -->
+  <ellipse cx="25" cy="19" rx="5" ry="7" fill="#dba9bb" opacity="0.9" transform="rotate(-18 25 19)"/>
+</svg>
